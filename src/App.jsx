@@ -75,7 +75,9 @@ function App() {
                 Задача 1: React приложение с переключением тем с использованием Material UI и
                 Emotion
               </Typography>
-              <ToggleButton onClick={handleToggleTheme}>Переключить тему</ToggleButton>
+              <ToggleButton onClick={handleToggleTheme}>
+                {!isDark ? 'Dark Mode' : 'Light Mode'}
+              </ToggleButton>
             </Container>
           </Box>
         </Box>
